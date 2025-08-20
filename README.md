@@ -14,7 +14,7 @@ This project provides two main features:
 
 ### 1. Clone the repository
 ```bash
-git clone repo_url
+git clone https://github.com/Arshit938/Darwix-AI-Assement.git
 ```
 
 ### 2. Create a virtual environment
